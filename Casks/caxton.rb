@@ -1,6 +1,6 @@
 cask "caxton" do
-  version "2.3.0"
-  sha256 "ff94c3b5624330920b3c1b5645ceca95a3f0d157c9880050799476e429969bfe"
+  version "2.3.1"
+  sha256 "8e2c61310effa90af837d4282aad8839f66bc2664afc149d09634c6737fec015"
 
   url "https://caxton.app/downloads/Caxton-#{version}.dmg"
   name "Caxton"
